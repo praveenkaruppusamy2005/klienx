@@ -1,0 +1,41 @@
+Replace all card-logo divs with:
+
+Card 01:
+<div className="card-logo blue-logo">
+  <span className="card-logo-number">01</span>
+</div>
+
+Card 02:
+<div className="card-logo red-logo">
+  <span className="card-logo-number">02</span>
+</div>
+
+Card 03:
+<div className="card-logo green-logo">
+  <span className="card-logo-number">03</span>
+</div>
+
+Card 04:
+<div className="card-logo pink-logo">
+  <span className="card-logo-number">04</span>
+</div>
+
+Card 05:
+<div className="card-logo teal-logo">
+  <span className="card-logo-number">05</span>
+</div>
+
+Card 06:
+<div className="card-logo cyan-logo">
+  <span className="card-logo-number">06</span>
+</div>
+
+Card 07:
+<div className="card-logo purple-logo">
+  <span className="card-logo-number">07</span>
+</div>
+
+Card 08:
+<div className="card-logo orange-logo">
+  <span className="card-logo-number">08</span>
+</div>
